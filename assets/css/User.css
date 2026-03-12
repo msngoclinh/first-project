@@ -1,0 +1,225 @@
+#main{
+    width: 100%;
+}
+
+#users-middle {   
+    margin: 0 10%;
+}
+
+.user-name {
+    padding-left: 2%;
+    width: 71%;
+    font-size: 1.6rem;
+    display: inline-block;
+}
+.Edit > a{
+    color: #000;
+}
+
+.user-avatar{
+    margin-top: 20px;
+}
+
+.avatar-img
+{
+    width: 15%;
+    border-radius: 50%;
+    position: relative;
+}
+.user-name
+{
+   position: absolute ;
+}
+
+.Edit{
+    width: 5%;
+    font-size: 1.2rem;
+    float: right;
+    display: inline-block;
+    text-align: center;
+    border-radius: 10%;
+    margin-top: 6.5rem;
+}
+
+.user-name>h1 {
+    font-weight: 500;
+}
+
+#content-middle .Profile,
+#content-middle .Security,
+#content-middle .orderHistory{
+    width: 100%;
+    margin-top: 1rem;
+}
+
+
+.Profile-Name,
+.Profile-Date,
+.Profile-Address,
+.Security-Email,
+.Security-Password {
+    display: flex;
+    padding: 1rem 0rem;
+}
+
+.Profile-table,
+.Security-table{
+    width: 100%;
+    text-decoration: none;
+    color: #000;
+}
+
+.Profile-Name .Sub-Name-L,
+.Profile-Date .Sub-Date-L,
+.Profile-Address .Sub-Address-L,
+.Security-Password .Sub-Password-L,
+.orderHistory-bill .Sub-bill-L{
+    width: 30%;
+}
+
+.Profile-Name .Sub-Name-M,
+.Profile-Date .Sub-Date-M,
+.Profile-Address .Sub-Address-M,
+.orderHistory-bill .Sub-bill-M{
+    width: 70%;
+    font-size: 1.2rem;
+}
+
+.Profile-Address .Sub-Address-M > input{
+    width: 100%;
+    background-color: none;
+}
+
+.Security-Password .Sub-Password-M{
+    width: 60%;
+    font-size: 1.2rem;
+}
+.Security-Password .Sub-Password-R
+{
+    width: 10%;
+    font-size: 1.3rem;
+    
+}
+
+.Security-Password .Sub-Password-R > i 
+{
+    width: 10%;
+    font-size: 1.3rem;
+    color: #000;
+}
+
+#sub-name,
+#sub-address,
+#sub-date,
+#sub-password{
+    border: 0px;
+}
+
+.orderHistory-bill{
+    display: flex;
+    padding: 1rem 0 0 0 ;
+    color: #000;
+  
+}
+
+.orderHistory-bill p{
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+}
+
+.orderHistory-bill > a{
+    width: 100%;
+}
+.orderHistory-bill .History-imgs{
+    width: 50%;
+    border-radius: 15%;
+}
+
+.orderHistory-bill .Sub-bill-M{
+    width: 65%;
+    font-size: 1.4rem;
+}
+
+.orderHistory-bill .Sub-bill-R{
+    width: 10%;
+    font-size: 1.3rem;
+}
+
+.orderHistory-bill .Sub-bill-M,
+.orderHistory-bill .Sub-bill-R{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.orderHistory-bill input{
+    border: 0px;
+}
+.Sub-bill-L a:hover{
+    opacity: 80%;
+}
+.Sub-bill-M span{
+    font-weight: 600;
+}
+.Sub-bill-Detail{
+    width: 100%;
+    text-align: center;
+}
+.Detail-bill {
+    color: #000;
+}
+.Detail-bill .Sub-bill-Detail:hover {
+    background-color: lightgray;
+}
+
+#showmore-btn{
+    text-align: center;
+}
+
+.users-logout{
+   text-align: right;
+}
+
+.users-logout .sub-users-logout{
+   display: inline-block;
+   font-size: 1.2rem;
+   color: #000;
+}
+
+.users-logout a:hover{
+    border-radius: 15%;
+    background-color: lightgray;
+ }
+
+/* user-edit-form  */
+.edit-title{
+    margin: 1.5rem 0rem;
+    text-align: center;
+}
+.form-table{
+    margin: 0 30%;
+}
+
+#edit-form{
+ }
+
+#cancel-btn{
+    margin-left: 5%;
+}
+
+#cancel-btn > a{
+    color: white;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1080px) {
+    .form-table{
+        margin: 0 25%;
+     }
+  }
+  
+  @media (max-width: 767px) {
+    .form-table{
+        margin: 0 20%;
+     }
+  }
+

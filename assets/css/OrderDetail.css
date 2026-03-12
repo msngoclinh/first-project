@@ -1,0 +1,119 @@
+.Detail-mid{
+    margin-top: 115px;
+    margin-bottom: 50px;
+    padding: 0 20%;
+}
+.Detail-mid .back-arrow{
+    font-size: 2rem;
+}
+
+.Detail-mid .back-arrow a{
+    color: #000 ;
+}
+.Detail-mid .back-arrow a:hover{
+    color: #0d6efd ;
+}
+
+
+.Detail-mid .detail-Status{
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.Order-information .Sub-order-information {
+    margin: 1rem 0;
+}
+
+.Order-information .Sub-order-information p{
+    color: #000;
+    font-size: 1.5rem;
+    padding-right: 2rem;
+}
+
+.Order-information .Sub-order-information p>span{
+    color: #888;
+    margin-left: 1.5rem;
+}
+
+
+.sub-producs-detail .producs-Color,
+.sub-producs-detail .producs-Price,
+.sub-producs-detail .producs-Qty{
+    margin-top: 1rem;
+}
+.sub-producs-detail p{
+    color: #000;
+    font-size: 1.5rem;
+    padding-right: 2rem;
+    
+    
+}
+.sub-producs-detail p>span{
+    color: #888;
+    margin-left: 1.5rem;
+}
+.products .sub-products{
+    display: flex;
+    line-height: 25px;
+}
+.detail-Status a{
+    font-size: 1.5rem;
+    width: 5%;
+    color:#000;
+}
+.detail-Status a:hover{
+    background-color: lightgray;
+}
+.detail-Status h1{
+
+}
+.products img{
+    width: 250px;
+    border-radius: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+#item strong{
+color:#000
+}
+
+.shipping-information .shipping-information-left,
+.delivery-address .delivery-address-left,
+.Total .Total-left,
+.order-inform .order-inform-left{
+    width: 25%;
+}
+.Detail-mid  h2{
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+.delivery-address  span{
+    font-weight: 500;
+}
+
+.products .sub-products{
+    margin: 0.5rem 0;
+}
+.producs-detail .producs-detail-left{
+   margin-right: 0.5rem;
+}
+.sub-products .producs-detail{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.Detail-mid .Order-total .Sub-order-total{
+    text-align: right;
+}
+.Detail-mid .Order-total .Sub-order-total p{
+
+    color:#000;
+    font-size: 3rem;
+}
+
+.Detail-mid .Order-total .Sub-order-total p>span{
+    color:#888;
+    margin-left: 1.5rem;
+}

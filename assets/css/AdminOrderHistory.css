@@ -1,0 +1,50 @@
+th.customer-account-pass.orderHistory-resolved {
+    width: 100px;
+}
+td#customer-account-pass\ orderHistory-Account {
+    width: 250px;
+}
+.information th{
+    width: 150px;
+}
+input#Name-Account, input#Time {
+    width: 250px;
+}
+.fix-form-container
+{
+    margin-top: 150px;
+    height: 600px;
+    width: 70%;
+}
+input[id="checkbox-form"] {
+    width: 40px;
+    float: left;
+}
+tr td{
+    border: 1px solid black;
+}
+td#item ,td.qty,td#price{
+    border: 1px solid black;
+}
+input#qty {
+    border: 0px;
+ 
+}
+a{
+    text-decoration:none ;
+}
+input[type="text"] {
+    width: 250px;
+}
+
+.form-information{
+    margin: 0.5rem 0;
+}
+
+.form-information > label{
+    width: 20%;
+}
+
+.form-information > input{
+    text-align: left;
+}

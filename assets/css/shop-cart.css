@@ -1,0 +1,209 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #333;
+    background-color: #fff;
+}
+#layout-page-first{
+    display: flex;
+    margin-top: 240px; 
+    flex-direction: column;
+    justify-items: center;
+}
+.header-page .title-cart{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 0.625rem;
+}
+.text-center{
+    margin-bottom: 0.625rem;
+}
+tr.th .image, .item, .qty, .price, .remove{
+    border-right: 1px solid #f0f0f0;
+    border-left: 1px solid #f0f0f0;
+    text-align: center;
+    padding: 20px 0px;
+}
+#cartformpage table {
+    margin-bottom: 20px;
+}
+tbody {
+    display: table-row-group;
+    vertical-align: middle;
+    border-color: inherit;
+}
+table {
+    max-width: 100%;
+    background-color: transparent;
+}
+table {
+    border-spacing: 0;
+    border-collapse: collapse;
+}
+#cartformpage table td, #layout-page-card #cartformpage table th {
+    border: 1px solid #f0f0f0;
+    text-align: center;
+    padding: 20px 0px;
+}
+input {
+    width: 65px;
+    text-align: center;
+}
+#layout-page-card .inner-left.inner-right {
+    padding: 0px;
+}
+.buttons #checkout, #update-cart {
+    background: #ec2424;
+    padding: 10px;
+    border: none;
+    border-radius: 15%;
+    color: white;
+    font-size: 18px;
+    margin-right: 5px;
+}
+.col-md-6{
+    display: flex;
+    justify-content: space-around;
+}
+.form_abte{
+    position: fixed;
+    top:  0 ; 
+    left:  0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    display: none;
+    height: 100%;
+
+}
+.form_abte-close{
+    float: right;
+    margin: 1rem;
+}
+.form_abte-container{
+    background-color:  #fff;
+    height: 80%;
+    width: 80%;
+    border-radius: 2px;
+    background-image: url('/assest/img/background/user-background.jpg') ;
+}
+
+.form_abte-header .form_abte-header-name
+{ 
+    text-align: center;
+    padding-top: 32px;
+}
+.main_form{
+    margin-top: 80px;
+}
+.information{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.name ,.address,.number, .payment_methods{
+    display: flex;
+    justify-content: center;
+}
+.bghead {
+    background: lavenderblush;
+}
+input{
+    width: 31.25rem ;
+    height: 1.875rem ;
+    margin-top: 20px;
+    font-size: 16px;
+}
+label{
+    padding-right: 30px;
+    font-size: 1.3rem;
+}
+.fled_select{  
+    width: 182px;
+    height: 32px;
+    margin-top: 20px;
+}
+#abte{
+    margin-top: 40px;
+    margin-left: 10px;
+    border-radius: 2px;
+    height: 54px;
+    width: 104px;
+    margin-left: 120px;
+}
+#address{
+    margin-right: 20px;
+
+}
+.payment_methods
+{    
+    margin-top: 20px;
+}
+.form_abte-close:hover{
+    opacity: 0.7 ;
+}
+.open{
+    display: flex;
+}
+button#checkout {
+    width: 85px;
+}
+.qty > input 
+{
+    width: 104px ; 
+}
+.abte_suss{
+    position: fixed;
+    top:  0 ; 
+    left:  0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    display: none;
+}
+.form_abte-sus > i{
+    color: green;
+    font-size: 2.5rem;
+}
+.text-sus
+{
+    color: green;
+}
+.ss-bghead{
+    width: 400px;
+    height: 300px;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+}
+h1.ss-name {
+    margin-top: 110px;
+}
+.abte_suss.open{
+    display: flex;
+}
+.abte_suss{
+    display: none;
+}
+.bte_suss-close{
+    float: right;
+}
+input.sub-search-box {
+    text-align: left;
+    margin-top: 0px;
+}
+#product_image img{
+    width: 100px;
+}
